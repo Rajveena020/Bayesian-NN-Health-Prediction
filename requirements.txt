@@ -1,0 +1,10 @@
+jax
+jaxlib
+numpyro
+xgboost
+shap
+scikit-learn
+pandas
+matplotlib
+seaborn
+ucimlrepo

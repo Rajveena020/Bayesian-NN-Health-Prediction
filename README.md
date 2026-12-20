@@ -58,7 +58,7 @@ git clone https://github.com/Rajveena020/bayesian-health-prediction.git
 cd bayesian-health-prediction
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install jax jaxlib numpyro xgboost shap scikit-learn pandas matplotlib seaborn ucimlrepo
+pip install -r requirements.txt
 ```
 
 ## Usage
