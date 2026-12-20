@@ -54,7 +54,7 @@ bayesian-health-prediction/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/bayesian-health-prediction.git
+git clone https://github.com/Rajveena020/bayesian-health-prediction.git
 cd bayesian-health-prediction
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
